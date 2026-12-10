@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ProgressBar android:layout_gravity="center" android:id="@id/progressBar" android:padding="-15.0dp" android:layout_width="match_parent" android:layout_height="match_parent" android:indeterminate="false" android:progressDrawable="@drawable/bg_round_progress" style="@style/Widget.AppCompat.ProgressBar.Horizontal" />
+    <com.google.android.material.textview.MaterialTextView android:textAppearance="@style/TextAppearance.Text_16_400" android:textColor="@color/snack_text" android:layout_gravity="center" android:id="@id/tvProgress" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+</FrameLayout>

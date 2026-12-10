@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@drawable/bg_indicator" android:clickable="true" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.facebook.shimmer.ShimmerFrameLayout android:layout_gravity="center" android:id="@id/shimmerLayout" android:layout_width="wrap_content" android:layout_height="wrap_content" app:shimmer_auto_start="true" app:shimmer_base_alpha="1.0" app:shimmer_duration="2400" app:shimmer_highlight_alpha="0.4" app:shimmer_highlight_color="@color/text_3" app:shimmer_repeat_mode="restart">
+        <com.google.android.material.textview.MaterialTextView android:textAppearance="@style/TextAppearance.Text_14_400" android:textColor="@color/text_1" android:gravity="center" android:layout_gravity="center_horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/in_line_indicator_title" android:paddingVertical="8.0dp" />
+    </com.facebook.shimmer.ShimmerFrameLayout>
+</FrameLayout>

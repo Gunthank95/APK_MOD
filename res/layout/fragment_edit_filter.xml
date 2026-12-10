@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:orientation="vertical" android:background="@color/screen_with_cards_background" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+        <include layout="@layout/view_fragment_appbar" />
+        <androidx.core.widget.NestedScrollView android:id="@id/svContent" android:visibility="gone" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+            <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" app:cardCornerRadius="0.0dp" app:cardUseCompatPadding="false">
+                    <LinearLayout android:orientation="vertical" android:paddingBottom="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <com.google.android.material.textfield.TextInputLayout android:id="@id/tilFilterName" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="24.0dp" android:hint="@string/enter_auto_assign_filter_name" android:layout_marginHorizontal="16.0dp">
+                            <com.google.android.material.textfield.TextInputEditText android:layout_gravity="start" android:id="@id/ietFilterName" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="0.0dp" android:maxLines="1" android:minLines="1" android:singleLine="true" android:maxLength="100" android:inputType="textCapSentences" android:imeOptions="actionDone|flagNoFullscreen|flagNoExtractUi" android:textCursorDrawable="@null" android:textAlignment="viewStart" />
+                        </com.google.android.material.textfield.TextInputLayout>
+                        <com.taxsee.shared.feature.auto_assign_order.edit.edit_filter.ui.ColorPickerView android:id="@id/cpvFilterColor" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:paddingHorizontal="16.0dp" />
+                    </LinearLayout>
+                </com.google.android.material.card.MaterialCardView>
+                <com.google.android.material.textview.MaterialTextView android:textColor="@color/text_subtitle" android:gravity="start" android:id="@id/tvHint" android:paddingTop="20.0dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/auto_assign_hint" android:drawablePadding="18.0dp" android:drawableStart="@drawable/ic_length_out_info" android:textAlignment="viewStart" android:paddingStart="12.0dp" android:paddingEnd="10.0dp" app:drawableTint="@color/icon_accent_variant" />
+                <com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" app:cardCornerRadius="0.0dp" app:cardUseCompatPadding="false">
+                    <androidx.recyclerview.widget.RecyclerView android:id="@id/rvFilterOptions" android:layout_width="match_parent" android:layout_height="wrap_content" app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" />
+                </com.google.android.material.card.MaterialCardView>
+            </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
+        <FrameLayout android:id="@id/lSaveFilter" android:background="@color/card_background" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <com.google.android.material.button.MaterialButton android:id="@id/btnSaveFilter" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="16.0dp" android:text="@string/Save" />
+        </FrameLayout>
+    </LinearLayout>
+    <com.taxsee.driver.TaxseeCircularProgressIndicator android:layout_gravity="center" android:id="@id/pb_empty_loading" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="?actionBarSize" android:indeterminate="true" />
+</FrameLayout>

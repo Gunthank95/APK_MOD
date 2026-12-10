@@ -1,0 +1,61 @@
+.class public final Lw7a;
+.super Lb34;
+.source "r8-map-id-74e14eddadf5a2990c4b082c0659e2a9200128232af0b50604dd025c39854c35"
+
+
+# instance fields
+.field public final Z:Lot8;
+
+.field public final l0:F
+
+
+# direct methods
+.method public constructor <init>(Lot8;F)V
+    .locals 1
+
+    .line 1
+    const/4 v0, 0x0
+
+    .line 2
+    invoke-direct {p0, v0}, Lb34;-><init>(I)V
+
+    .line 5
+    iput-object p1, p0, Lw7a;->Z:Lot8;
+
+    .line 7
+    iput p2, p0, Lw7a;->l0:F
+
+    .line 9
+    return-void
+.end method
+
+
+# virtual methods
+.method public final j()Z
+    .locals 0
+
+    .line 1
+    const/4 p0, 0x1
+
+    .line 2
+    return p0
+.end method
+
+.method public final n(FFFLl4e;)V
+    .locals 1
+
+    .line 1
+    iget v0, p0, Lw7a;->l0:F
+
+    .line 3
+    sub-float/2addr p2, v0
+
+    .line 4
+    iget-object p0, p0, Lw7a;->Z:Lot8;
+
+    .line 6
+    invoke-virtual {p0, p1, p2, p3, p4}, Lot8;->n(FFFLl4e;)V
+
+    .line 9
+    return-void
+.end method

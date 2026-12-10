@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:id="@id/start_address_container" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="match_parent">
+            <androidx.appcompat.widget.AppCompatImageView android:layout_width="12.0dp" android:layout_height="12.0dp" android:layout_margin="4.0dp" android:src="@drawable/ic_order_card_start_point" />
+            <View android:layout_gravity="center" android:id="@id/first_divider" android:background="@color/divider_horizontal" android:layout_width="1.0dp" android:layout_height="wrap_content" />
+        </LinearLayout>
+        <LinearLayout android:layout_gravity="start" android:orientation="vertical" android:paddingBottom="8.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="12.0dp">
+            <com.google.android.material.textview.MaterialTextView android:textAppearance="@style/TextAppearance.Title" android:textColor="@color/text_title" android:ellipsize="end" android:id="@id/tv_title_start_address" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" />
+            <com.google.android.material.textview.MaterialTextView android:textAppearance="@style/TextAppearance.SubTitle" android:textColor="@color/text_subtitle" android:ellipsize="end" android:id="@id/tv_subtitle_start_address" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" />
+            <com.google.android.material.textview.MaterialTextView android:textAppearance="@style/TextAppearance.SubTitle" android:textColor="@color/text_title" android:ellipsize="end" android:id="@id/tv_meeting_place_start_address" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" />
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:id="@id/intermediate_address_container" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="match_parent">
+            <androidx.appcompat.widget.AppCompatImageView android:layout_width="12.0dp" android:layout_height="12.0dp" android:layout_margin="4.0dp" android:src="@drawable/ic_order_card_middle_point" />
+            <View android:layout_gravity="center" android:id="@id/second_divider" android:background="@color/divider_horizontal" android:layout_width="1.0dp" android:layout_height="wrap_content" />
+        </LinearLayout>
+        <LinearLayout android:layout_gravity="start" android:orientation="vertical" android:paddingBottom="8.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="12.0dp">
+            <com.google.android.material.textview.MaterialTextView android:textAppearance="@style/TextAppearance.Title" android:textColor="@color/text_subtitle" android:ellipsize="end" android:id="@id/tv_title_intermediate_address" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" />
+            <com.google.android.material.textview.MaterialTextView android:textAppearance="@style/TextAppearance.SubTitle" android:textColor="@color/text_subtitle" android:ellipsize="end" android:id="@id/tv_subtitle_intermediate_address" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" />
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:id="@id/final_address_container" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <androidx.appcompat.widget.AppCompatImageView android:layout_width="12.0dp" android:layout_height="12.0dp" android:layout_marginTop="4.0dp" android:layout_marginBottom="8.0dp" android:src="@drawable/ic_finish_point_fill" android:layout_marginHorizontal="4.0dp" />
+        <LinearLayout android:layout_gravity="start" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="12.0dp">
+            <com.google.android.material.textview.MaterialTextView android:textAppearance="@style/TextAppearance.Title" android:textColor="@color/text_title" android:ellipsize="end" android:id="@id/tv_title_final_address" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" />
+            <com.google.android.material.textview.MaterialTextView android:textAppearance="@style/TextAppearance.SubTitle" android:textColor="@color/text_subtitle" android:ellipsize="end" android:id="@id/tv_subtitle_final_address" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

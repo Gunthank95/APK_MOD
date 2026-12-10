@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_photo" android:background="?selectableItemBackgroundBorderless" android:layout_width="100.0dp" android:layout_height="100.0dp" android:src="@drawable/bg_profile_photo" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <FrameLayout android:layout_width="120.0dp" android:layout_height="120.0dp" app:layout_constraintBottom_toBottomOf="@id/iv_photo" app:layout_constraintEnd_toEndOf="@id/iv_photo" app:layout_constraintStart_toStartOf="@id/iv_photo" app:layout_constraintTop_toTopOf="@id/iv_photo">
+        <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="end|bottom" android:id="@id/iv_change_photo" android:background="?selectableItemBackgroundBorderless" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="10.0dp" android:src="@drawable/ic_profile_change_photo" android:layout_marginEnd="10.0dp" />
+    </FrameLayout>
+    <com.google.android.material.textview.MaterialTextView android:textAppearance="@style/TextAppearance.SubTitle" android:textColor="@color/text_subtitle" android:gravity="center" android:id="@id/tv_photo_description" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginTop="14.0dp" android:textAlignment="center" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/iv_photo" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,65 @@
+.class public final Lrv5;
+.super Ljava/lang/Object;
+.source "r8-map-id-74e14eddadf5a2990c4b082c0659e2a9200128232af0b50604dd025c39854c35"
+
+# interfaces
+.implements Lytg;
+
+
+# instance fields
+.field public final a:Landroidx/constraintlayout/widget/ConstraintLayout;
+
+.field public final b:Lcom/google/android/material/button/MaterialButton;
+
+.field public final c:Landroidx/recyclerview/widget/RecyclerView;
+
+.field public final d:Lcom/google/android/material/textview/MaterialTextView;
+
+.field public final e:Lcom/taxsee/view/progressbar/TaxseeProgressBar;
+
+
+# direct methods
+.method public constructor <init>(Landroidx/constraintlayout/widget/ConstraintLayout;Lcom/google/android/material/button/MaterialButton;Landroidx/recyclerview/widget/RecyclerView;Lcom/google/android/material/textview/MaterialTextView;Lcom/taxsee/view/progressbar/TaxseeProgressBar;)V
+    .locals 0
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    .line 3
+    .line 4
+    iput-object p1, p0, Lrv5;->a:Landroidx/constraintlayout/widget/ConstraintLayout;
+
+    .line 5
+    .line 6
+    iput-object p2, p0, Lrv5;->b:Lcom/google/android/material/button/MaterialButton;
+
+    .line 7
+    .line 8
+    iput-object p3, p0, Lrv5;->c:Landroidx/recyclerview/widget/RecyclerView;
+
+    .line 9
+    .line 10
+    iput-object p4, p0, Lrv5;->d:Lcom/google/android/material/textview/MaterialTextView;
+
+    .line 11
+    .line 12
+    iput-object p5, p0, Lrv5;->e:Lcom/taxsee/view/progressbar/TaxseeProgressBar;
+
+    .line 13
+    .line 14
+    return-void
+.end method
+
+
+# virtual methods
+.method public final getRoot()Landroid/view/View;
+    .locals 0
+
+    .line 1
+    iget-object p0, p0, Lrv5;->a:Landroidx/constraintlayout/widget/ConstraintLayout;
+
+    .line 2
+    .line 3
+    return-object p0
+.end method

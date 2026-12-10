@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:layoutDirection="locale"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center_horizontal" android:id="@id/ivSlideDown" android:layout_width="wrap_content" android:layout_height="10.0dp" android:layout_marginTop="8.0dp" android:src="@drawable/ic_slide_to_bottom_arrow_black" app:tint="@color/icon_default" />
+    <com.taxsee.shared.feature.auto_assign_order.select.shared.ui.FilterListView android:id="@id/vFilterList" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_marginTop="8.0dp" android:layout_weight="1.0" />
+    <View android:id="@id/vSettingsDivider" android:background="@color/screen_with_cards_background" android:visibility="visible" android:layout_width="match_parent" android:layout_height="8.0dp" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/llSettings" android:background="?selectableItemBackground" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="56.0dp">
+        <androidx.appcompat.widget.AppCompatImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_menu_preferences" android:scaleType="center" android:tint="@color/icon_default" android:contentDescription="@null" android:layout_marginStart="16.0dp" />
+        <com.google.android.material.textview.MaterialTextView android:textAppearance="@style/TextAppearance.Title" android:textColor="@color/text_title" android:ellipsize="end" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/AndroidSettings" android:maxLines="1" android:minLines="1" android:textAlignment="viewStart" android:layout_marginHorizontal="16.0dp" />
+    </LinearLayout>
+    <View android:id="@id/vTurnOffAutoDivider" android:background="@color/screen_with_cards_background" android:visibility="gone" android:layout_width="match_parent" android:layout_height="8.0dp" />
+    <com.google.android.material.textview.MaterialTextView android:textAppearance="@style/TextAppearance.IllustrationText" android:textColor="@color/text_title" android:id="@id/tvError" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/ErrorTryAgain" android:paddingHorizontal="32.0dp" android:paddingVertical="16.0dp" />
+    <com.google.android.material.button.MaterialButton android:id="@id/bRetry" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="16.0dp" android:text="@string/Repeat" style="?borderlessButtonStyle" />
+</LinearLayout>

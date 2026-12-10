@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/card_background" android:layout_width="match_parent" android:layout_height="wrap_content" android:layoutDirection="locale"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.google.android.material.textview.MaterialTextView android:textAppearance="@style/TextAppearance.Title" android:textColor="@color/text_title" android:layout_gravity="center" android:id="@id/tv_title" android:paddingTop="10.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/StartAlarmQst" />
+    <com.google.android.material.textview.MaterialTextView android:textAppearance="@style/TextAppearance.Title" android:layout_gravity="center" android:id="@id/tv_counter" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingVertical="5.0dp" />
+    <com.taxsee.driver.TaxseeLinearProgressIndicator android:id="@id/pb_timer" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="5.0dp" android:progress="100" android:indeterminate="false" android:layout_marginHorizontal="5.0dp" />
+    <LinearLayout android:orientation="horizontal" android:padding="10.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.google.android.material.button.MaterialButton android:layout_gravity="center_vertical" android:id="@id/btn_cancel" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/Cancel" android:layout_weight="1.0" android:layout_marginEnd="8.0dp" style="?materialButtonOutlinedStyle" />
+        <com.google.android.material.button.MaterialButton android:layout_gravity="center_vertical" android:id="@id/btn_action" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/Enable" android:layout_weight="1.0" android:layout_marginStart="8.0dp" />
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@color/login_background" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ScrollView android:id="@id/v_form_container" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_centerVertical="true">
+        <include android:id="@id/vForm" layout="@layout/layout_login_by_callsign_form" />
+    </ScrollView>
+    <com.taxsee.view.progressbar.TaxseeProgressBar android:id="@id/v_progressbar" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" style="@style/TaxseeProgressBar" />
+    <FrameLayout android:id="@id/vNetworkProblemsOverlay" android:background="#80000000" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <ScrollView android:id="@id/vNetworkProblemsContainer" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_centerVertical="true">
+        <com.google.android.material.card.MaterialCardView android:id="@id/vNetworkProblems" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginHorizontal="16.0dp" app:cardBackgroundColor="@color/login_background" app:cardCornerRadius="16.0dp" app:cardUseCompatPadding="true">
+            <LinearLayout android:orientation="vertical" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="22.0sp" android:textStyle="bold" android:textColor="@color/text_1" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/connecting_takes_longer_than_usual" />
+                <TextView android:textSize="16.0sp" android:textColor="@color/text_1" android:id="@id/tv_network_problem" android:paddingTop="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" />
+                <TextView android:textSize="16.0sp" android:textColor="@color/text_1" android:gravity="center" android:paddingTop="24.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/connecting" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+    </ScrollView>
+</RelativeLayout>

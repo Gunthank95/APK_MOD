@@ -1,0 +1,36 @@
+.class public final synthetic Lcom/awal/maplc/MapLcMenu$$ExternalSyntheticLambda0;
+.super Ljava/lang/Object;
+.source "D8$$SyntheticClass"
+
+# interfaces
+.implements Lcom/awal/maplc/MapLcMenu$Pick;
+
+
+# instance fields
+.field public final synthetic f$0:Lcom/awal/maplc/MapLcMenu;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lcom/awal/maplc/MapLcMenu;)V
+    .locals 0
+
+    .line 0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lcom/awal/maplc/MapLcMenu$$ExternalSyntheticLambda0;->f$0:Lcom/awal/maplc/MapLcMenu;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final choose(I)V
+    .locals 1
+
+    .line 0
+    iget-object v0, p0, Lcom/awal/maplc/MapLcMenu$$ExternalSyntheticLambda0;->f$0:Lcom/awal/maplc/MapLcMenu;
+
+    invoke-virtual {v0, p1}, Lcom/awal/maplc/MapLcMenu;->lambda$show$1$com-awal-maplc-MapLcMenu(I)V
+
+    return-void
+.end method

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+        <include layout="@layout/view_fragment_appbar" />
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+            <com.google.android.material.textview.MaterialTextView android:textAppearance="@style/TextAppearance.Text_18_400" android:textColor="@color/text_title" android:gravity="center_horizontal" android:id="@id/tv_tip" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:layout_marginHorizontal="16.0dp" />
+            <com.mukeshsolanki.OtpView android:textAppearance="@style/TextAppearance.Text_40_400" android:textColor="@color/text_title" android:textColorHint="@color/text_title" android:id="@id/v_code" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="64.0dp" android:itemBackground="@android:color/transparent" android:inputType="number" android:imeOptions="actionDone" android:textIsSelectable="false" android:importantForAutofill="no" app:OtpCursorColor="@color/text_title" app:OtpCursorWidth="2.0dp" app:OtpHideLineWhenFilled="false" app:OtpItemCount="4" app:OtpItemSpacing="4.0dp" app:OtpItemWidth="40.0dp" app:OtpLineColor="@color/text_subtitle" app:OtpLineWidth="2.0dp" app:OtpState_filled="true" app:OtpViewType="line" style="@style/OtpWidget.OtpView" />
+        </LinearLayout>
+        <com.google.android.material.textview.MaterialTextView android:textAppearance="@style/TextAppearance.Text_16_500" android:textColor="@color/text_subtitle" android:gravity="center_horizontal" android:id="@id/tv_next_resend_timer" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="16.0dp" android:layout_marginHorizontal="16.0dp" />
+        <com.google.android.material.button.MaterialButton android:id="@id/b_resent_code" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="16.0dp" android:text="@string/start_registration_resent_code_button" android:layout_marginHorizontal="16.0dp" />
+    </LinearLayout>
+    <com.taxsee.view.progressbar.TaxseeProgressBar android:id="@id/pb_fullscreen" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" style="@style/TaxseeProgressBar" />
+</FrameLayout>

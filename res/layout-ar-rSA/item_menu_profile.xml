@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:background="?selectableItemBackground" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="@dimen/list_item_height"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="16.0dp" android:paddingEnd="@dimen/menu_item_horizontal_padding" android:paddingVertical="8.0dp">
+        <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center_vertical" android:id="@id/icon" android:layout_width="56.0dp" android:layout_height="56.0dp" android:src="@drawable/ic_profile" android:scaleType="centerCrop" android:layout_marginEnd="@dimen/menu_item_horizontal_padding" app:tint="@color/icon_default" />
+        <LinearLayout android:layout_gravity="center_vertical" android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <com.google.android.material.textview.MaterialTextView android:textAppearance="@style/TextAppearance.Title" android:textColor="@color/text_title" android:ellipsize="end" android:gravity="start" android:id="@id/title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:minLines="1" android:singleLine="true" android:textDirection="ltr" />
+            <com.google.android.material.textview.MaterialTextView android:textAppearance="@style/TextAppearance.SubTitle" android:textColor="@color/text_title" android:ellipsize="end" android:gravity="start" android:id="@id/subtitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:text="@string/subtitle_profile_menu_item" android:maxLines="1" android:minLines="1" android:singleLine="true" />
+        </LinearLayout>
+    </LinearLayout>
+    <com.awal.ui.AutoAcceptSwitch android:textSize="16.0sp" android:textColor="@color/text_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="52.0dp" android:text="@string/awal_auto_accept" android:layout_marginHorizontal="16.0dp" android:paddingVertical="8.0dp" />
+</LinearLayout>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation android:id="@id/replenish_flow" app:startDestination="@id/replenish"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <fragment android:name="com.taxsee.feature.replenish.replenishment.ui.ReplenishFragment" android:id="@id/replenish">
+        <argument android:name="organizationId" app:argType="long" />
+        <action android:id="@id/action_replenish_to_methods" app:destination="@id/replenishMethods" />
+        <action android:id="@id/action_replenish_to_organization_picker" app:destination="@id/organizationPicker" />
+    </fragment>
+    <dialog android:name="com.taxsee.feature.replenish.replenishment.ui.OrganizationPickerFragment" android:id="@id/organizationPicker">
+        <argument android:name="usePersianDigits" android:defaultValue="false" app:argType="boolean" />
+        <argument android:name="organizations" app:argType="com.taxsee.feature.replenish.replenishment.ui.OrganizationPickerItem[]" />
+    </dialog>
+    <fragment android:name="com.taxsee.feature.replenish.methods.ui.ReplenishMethodsFragment" android:id="@id/replenishMethods">
+        <argument android:name="accountId" app:argType="long" />
+        <action android:id="@id/action_replenish_methods_to_remove_bank_cards" app:destination="@id/removeBankCards" />
+    </fragment>
+    <fragment android:name="com.taxsee.feature.replenish.remove_card.ui.RemoveBankCardsFragment" android:id="@id/removeBankCards">
+        <argument android:name="accountId" app:argType="long" />
+    </fragment>
+</navigation>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="confirmation_code_attempts_left">
+        <item quantity="other">លេខកូដមិនត្រឹមត្រូវ។ នៅសល់ការព្យាយាម %d ។</item>
+    </plurals>
+    <plurals name="confirmation_code_attempts_left_short">
+        <item quantity="other">នៅសល់ការព្យាយាម %d ។</item>
+    </plurals>
+    <plurals name="next_order_accepted_countdown_message">
+        <item quantity="other">ការកក់នឹងត្រូវបានទទួលយកនៅក្នុង %1$s វិនាទី</item>
+    </plurals>
+    <plurals name="next_order_countdown_message">
+        <item quantity="other">កក់ការធ្វើដំណើរនឹងត្រូវបានលុបចោលក្នុងរយៈពេល %1$s វិនាទី</item>
+    </plurals>
+    <plurals name="quantity_in_days">
+        <item quantity="other">%d ថ្ងៃ</item>
+    </plurals>
+</resources>

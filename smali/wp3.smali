@@ -1,0 +1,14 @@
+.class public interface abstract Lwp3;
+.super Ljava/lang/Object;
+.source "r8-map-id-74e14eddadf5a2990c4b082c0659e2a9200128232af0b50604dd025c39854c35"
+
+
+# virtual methods
+.method public abstract i(F)Z
+.end method
+
+.method public abstract j()F
+.end method
+
+.method public abstract l()V
+.end method

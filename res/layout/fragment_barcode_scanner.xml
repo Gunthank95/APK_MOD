@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/container" android:background="@color/camera_bottom_panel_background" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.feature.order_options_edit.qr_scanner.CameraOverlayLayout android:layout_width="match_parent" android:layout_height="match_parent">
+        <io.fotoapparat.view.CameraView android:id="@id/cameraView" android:layout_width="match_parent" android:layout_height="match_parent" />
+    </com.feature.order_options_edit.qr_scanner.CameraOverlayLayout>
+    <com.feature.order_options_edit.qr_scanner.ScannerOverlayView android:id="@id/scannerOverlay" android:layout_width="match_parent" android:layout_height="match_parent" app:borderColor="@color/divider_accent_variant">
+        <com.google.android.material.textview.MaterialTextView android:textAppearance="@style/TextAppearance.Title" android:textColor="@color/top_appbar_title" android:gravity="center" android:id="@id/tvTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/qr_code_scanner_tip" />
+        <com.google.android.material.textview.MaterialTextView android:textAppearance="@style/TextAppearance.Title" android:textColor="@color/text_error" android:gravity="center" android:id="@id/tvError" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/qr_code_scanner_error" />
+    </com.feature.order_options_edit.qr_scanner.ScannerOverlayView>
+    <com.feature.order_options_edit.qr_scanner.RectangleView android:id="@id/rectangles" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <androidx.constraintlayout.widget.ConstraintLayout android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent">
+        <androidx.appcompat.widget.AppCompatImageView android:id="@id/backButton" android:background="?selectableItemBackgroundBorderless" android:padding="16.0dp" android:layout_width="56.0dp" android:layout_height="56.0dp" android:src="@drawable/ic_arrow_back" android:scaleType="center" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:tint="@color/top_appbar_icon" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</FrameLayout>

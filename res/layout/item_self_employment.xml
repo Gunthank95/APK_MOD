@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" app:cardCornerRadius="16.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.google.android.material.textview.MaterialTextView android:textAppearance="@style/TextAppearance.Title" android:textColor="@color/text_title" android:id="@id/tv_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/self_employment_details_self_employment_card_title" />
+        <com.google.android.material.textview.MaterialTextView android:textAppearance="@style/TextAppearance.SubTitle" android:textColor="@color/text_subtitle" android:id="@id/tv_subtitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:text="@string/self_employment_details_self_employment_card_subtitle" />
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/v_action" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp">
+            <com.google.android.material.textview.MaterialTextView android:textAppearance="@style/TextAppearance.Text_14_500" android:textColor="@color/text_accent" android:id="@id/tv_action" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/self_employment_details_action" />
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_action" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_details" android:layout_marginStart="4.0dp" app:tint="@color/icon_accent" />
+        </LinearLayout>
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.appcompat.widget.AppCompatCheckedTextView android:textAppearance="@style/TextAppearance.Title" android:ellipsize="marquee" android:id="@id/textView" android:background="@color/background_1" android:layout_width="match_parent" android:layout_height="?dropdownListPreferredItemHeight" android:singleLine="true" style="?android:spinnerDropDownItemStyle" />
+</LinearLayout>

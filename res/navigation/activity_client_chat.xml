@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation android:id="@id/client_chat" app:startDestination="@id/clientChat"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <fragment android:name="com.taxsee.feature.chat.client.ui.ClientChatFragment" android:id="@id/clientChat">
+        <argument android:name="id" app:argType="string" />
+        <argument android:name="name" app:argType="string" />
+        <argument android:name="orderContactInfo" android:defaultValue="@null" app:argType="com.taxsee.feature.order_actions.communication.OrderContactInfo" app:nullable="true" />
+    </fragment>
+</navigation>

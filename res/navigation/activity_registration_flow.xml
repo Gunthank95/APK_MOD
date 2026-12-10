@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation android:id="@id/activityRegistrationFlow" app:startDestination="@id/city"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <fragment android:name="com.taxsee.feature.registration.country.RegistrationCountriesFragment" android:id="@id/countries">
+        <argument android:name="registrationToken" app:argType="string" app:nullable="true" />
+        <argument android:name="selectedCountryCode" app:argType="string" />
+        <argument android:name="filteredCodes" app:argType="string[]" app:nullable="true" />
+        <argument android:name="isNeedSelectCity" android:defaultValue="false" app:argType="boolean" />
+        <action android:id="@id/actionCountriesToCity" app:destination="@id/city" />
+    </fragment>
+    <fragment android:name="com.taxsee.feature.registration.city.RegistrationPlacesFragment" android:id="@id/city">
+        <argument android:name="phone" android:defaultValue="@null" app:argType="string" app:nullable="true" />
+        <argument android:name="registrationToken" android:defaultValue="@null" app:argType="string" app:nullable="true" />
+        <argument android:name="longCode" android:defaultValue="@null" app:argType="string" app:nullable="true" />
+        <argument android:name="selectedCountryCode" app:argType="string" />
+        <argument android:name="countryName" app:argType="string" />
+        <argument android:name="selectedPlaceId" android:defaultValue="-1" app:argType="integer" />
+        <argument android:name="isFromCountries" android:defaultValue="false" app:argType="boolean" />
+        <argument android:name="isNeedResult" android:defaultValue="false" app:argType="boolean" />
+        <action android:id="@id/actionCityToStartRegistration" app:destination="@id/startRegistration" />
+    </fragment>
+    <fragment android:name="com.taxsee.feature.registration.start.StartRegistrationFragment" android:id="@id/startRegistration">
+        <argument android:name="phone" android:defaultValue="@null" app:argType="string" app:nullable="true" />
+        <argument android:name="registrationToken" android:defaultValue="@null" app:argType="string" app:nullable="true" />
+        <argument android:name="longCode" app:argType="string" app:nullable="true" />
+        <argument android:name="selectedCountryCode" app:argType="string" />
+        <argument android:name="countryName" app:argType="string" />
+        <argument android:name="selectedPlaceId" app:argType="integer" />
+        <argument android:name="selectedPlaceName" app:argType="string" />
+        <action android:id="@id/actionStartRegistrationToCity" app:destination="@id/city" />
+        <action android:id="@id/actionStartRegistrationToCountries" app:destination="@id/countries" />
+        <action android:id="@id/actionStartRegistrationToPhoneConfirm" app:destination="@id/phoneConfirm" />
+        <action android:id="@id/actionStartRegistrationToPartnerships" app:destination="@id/partnerships" />
+    </fragment>
+    <fragment android:name="com.taxsee.feature.registration.start.PhoneConfirmFragment" android:id="@id/phoneConfirm">
+        <argument android:name="phone" app:argType="string" />
+        <argument android:name="placeId" app:argType="integer" />
+        <argument android:name="baseId" app:argType="integer" />
+        <argument android:name="longCode" app:argType="string" />
+        <argument android:name="authType" app:argType="string" />
+        <argument android:name="codeSentDescription" app:argType="string" />
+        <argument android:name="countryCode" app:argType="string" />
+        <argument android:name="countryName" app:argType="string" />
+        <argument android:name="nextResentCodeTimeMs" app:argType="long" />
+        <argument android:name="loginServerTimeMs" app:argType="long" />
+        <action android:id="@id/actionPhoneConfirmToPartnerships" app:destination="@id/partnerships" />
+    </fragment>
+    <fragment android:name="com.taxsee.feature.registration.partnership.PartnershipsFragment" android:id="@id/partnerships">
+        <argument android:name="registrationToken" app:argType="string" />
+        <argument android:name="countryCode" app:argType="string" />
+        <argument android:name="countryName" app:argType="string" />
+        <argument android:name="placeId" app:argType="integer" />
+        <argument android:name="phone" app:argType="string" />
+        <argument android:name="longCode" app:argType="string" />
+        <action android:id="@id/actionPartnershipsToPartnershipPossibilities" app:destination="@id/partnershipPossibilities" />
+        <action android:id="@id/actionPartnershipsToPersonalInformation" app:destination="@id/personalInformation" />
+    </fragment>
+    <dialog android:name="com.taxsee.feature.registration.partnership.PartnershipPossibilitiesFragment" android:id="@id/partnershipPossibilities">
+        <argument android:name="title" app:argType="string" />
+        <argument android:name="subtitle" app:argType="string" />
+        <argument android:name="withAuto" app:argType="boolean" />
+        <argument android:name="possibilities" app:argType="com.taxsee.feature.registration.partnership.PossibilityDto[]" />
+    </dialog>
+    <fragment android:name="com.taxsee.feature.registration.personal_informantion.PersonalInformationFragment" android:id="@id/personalInformation">
+        <argument android:name="registrationToken" app:argType="string" />
+        <argument android:name="countryCode" app:argType="string" />
+        <argument android:name="countryName" app:argType="string" />
+        <argument android:name="isPartnershipWithAuto" app:argType="boolean" />
+        <argument android:name="placeId" app:argType="integer" />
+        <argument android:name="phone" app:argType="string" />
+        <argument android:name="longCode" app:argType="string" />
+        <action android:id="@id/actionPersonalInformationToSexPicker" app:destination="@id/sexPicker" />
+        <action android:id="@id/actionPersonalInformationToDatePicker" app:destination="@id/datePicker" />
+        <action android:id="@id/actionPersonalInformationToEnterDocument" app:destination="@id/enterDocument" />
+        <action android:id="@id/actionPersonalInformationToEnterTransportInfo" app:destination="@id/enterTransportInfo" />
+        <action android:id="@id/actionPersonalInformationToSelectDuplicate" app:destination="@id/selectDuplicate" />
+    </fragment>
+    <dialog android:name="com.taxsee.feature.registration.personal_informantion.sex_picker.SexPickerFragment" android:id="@id/sexPicker" />
+    <dialog android:name="com.taxsee.feature.registration.date_picker.DatePickerFragment" android:id="@id/datePicker">
+        <argument android:name="currentDate" app:argType="long" />
+        <argument android:name="title" app:argType="string" />
+        <argument android:name="dateBounds" app:argType="string" />
+        <argument android:name="maxDate" android:defaultValue="-1L" app:argType="long" />
+    </dialog>
+    <fragment android:name="com.taxsee.feature.registration.document.EnterDocumentFragment" android:id="@id/enterDocument">
+        <argument android:name="documentType" app:argType="string" />
+        <argument android:name="phone" app:argType="string" />
+        <argument android:name="countryCode" app:argType="string" />
+        <argument android:name="countryName" app:argType="string" />
+        <argument android:name="registrationToken" app:argType="string" />
+        <argument android:name="driverId" app:argType="integer" />
+        <argument android:name="baseId" app:argType="integer" />
+        <argument android:name="placeId" app:argType="integer" />
+        <argument android:name="withAuto" app:argType="boolean" />
+        <argument android:name="longCode" app:argType="string" />
+        <action android:id="@id/actionEnterDocumentToCountries" app:destination="@id/countries" />
+        <action android:id="@id/actionEnterDocumentToDatePicker" app:destination="@id/datePicker" />
+        <action android:id="@id/actionEnterDocumentToEnterTransportInfo" app:destination="@id/enterTransportInfo" />
+        <action android:id="@id/actionEnterDocumentToRegisterFinished" app:destination="@id/registerFinished" />
+    </fragment>
+    <fragment android:name="com.taxsee.feature.registration.transport.EnterTransportInfoFragment" android:id="@id/enterTransportInfo">
+        <argument android:name="phone" app:argType="string" />
+        <argument android:name="countryCode" app:argType="string" />
+        <argument android:name="registrationToken" app:argType="string" />
+        <argument android:name="driverId" app:argType="integer" />
+        <argument android:name="baseId" app:argType="integer" />
+        <argument android:name="longCode" app:argType="string" />
+        <argument android:name="placeId" app:argType="integer" />
+        <action android:id="@id/actionEnterTransportInfoToCountries" app:destination="@id/countries" />
+        <action android:id="@id/actionEnterTransportInfoToTransportCategoryPicker" app:destination="@id/transportCategoryPicker" />
+        <action android:id="@id/actionEnterTransportInfoToTransportYearPicker" app:destination="@id/transportYearPicker" />
+        <action android:id="@id/actionEnterTransportInfoToTransportColorPicker" app:destination="@id/transportColorPicker" />
+        <action android:id="@id/actionEnterTransportInfoToTransportMarkPicker" app:destination="@id/transportMarkPicker" />
+        <action android:id="@id/actionEnterTransportInfoToRegisterFinished" app:destination="@id/registerFinished" />
+    </fragment>
+    <dialog android:name="com.taxsee.feature.registration.transport.picker.TransportCategoryPickerFragment" android:id="@id/transportCategoryPicker">
+        <argument android:name="registrationToken" app:argType="string" />
+        <argument android:name="countryCode" app:argType="string" />
+        <argument android:name="selectedCategoryId" app:argType="integer" />
+    </dialog>
+    <dialog android:name="com.taxsee.feature.registration.transport.picker.TransportYearPickerFragment" android:id="@id/transportYearPicker">
+        <argument android:name="selectedYear" app:argType="integer" />
+    </dialog>
+    <fragment android:name="com.taxsee.feature.registration.transport.picker.TransportColorPickerFragment" android:id="@id/transportColorPicker">
+        <argument android:name="registrationToken" app:argType="string" />
+        <argument android:name="selectedColorId" app:argType="integer" />
+    </fragment>
+    <fragment android:name="com.taxsee.feature.registration.transport.picker.TransportMarkPickerFragment" android:id="@id/transportMarkPicker">
+        <argument android:name="registrationToken" app:argType="string" />
+        <argument android:name="categoryId" app:argType="integer" />
+        <argument android:name="countryCode" app:argType="string" />
+        <argument android:name="selectedMarkId" app:argType="integer" />
+    </fragment>
+    <fragment android:name="com.taxsee.feature.registration.select_duplicate.SelectDuplicateFragment" android:id="@id/selectDuplicate">
+        <argument android:name="registrationToken" app:argType="string" />
+        <argument android:name="countryCode" app:argType="string" />
+        <argument android:name="countryName" app:argType="string" />
+        <argument android:name="baseId" app:argType="integer" />
+        <argument android:name="placeId" app:argType="integer" />
+        <argument android:name="withAuto" app:argType="boolean" />
+        <argument android:name="longCode" app:argType="string" />
+        <argument android:name="phone" app:argType="string" />
+        <argument android:name="duplicates" app:argType="com.taxsee.feature.registration.select_duplicate.DriverDuplicate[]" />
+        <argument android:name="registrationBody" app:argType="com.taxsee.feature.registration.personal_informantion.RegistrationBody" />
+        <action android:id="@id/actionSelectDuplicateToRestoreAccess" app:destination="@id/restoreAccess" />
+        <action android:id="@id/actionSelectDuplicateToEnterDocument" app:destination="@id/enterDocument" />
+        <action android:id="@id/actionSelectDuplicateToEnterTransportInfo" app:destination="@id/enterTransportInfo" />
+    </fragment>
+    <fragment android:name="com.taxsee.feature.registration.restore_access.RestoreAccessFragment" android:id="@id/restoreAccess">
+        <argument android:name="registrationToken" app:argType="string" />
+        <argument android:name="countryCode" app:argType="string" />
+        <argument android:name="baseId" app:argType="integer" />
+        <argument android:name="duplicate" app:argType="com.taxsee.feature.registration.select_duplicate.DriverDuplicate" />
+        <argument android:name="phone" app:argType="string" />
+        <action android:id="@id/actionRestoreAccessToConfirmChangeNumber" app:destination="@id/confirmChangeNumber" />
+    </fragment>
+    <fragment android:name="com.taxsee.feature.registration.confirm_change_number.ConfirmChangeNumberFragment" android:id="@id/confirmChangeNumber">
+        <argument android:name="registrationToken" app:argType="string" />
+        <argument android:name="countryCode" app:argType="string" />
+        <argument android:name="phone" app:argType="string" />
+        <argument android:name="duplicate" app:argType="com.taxsee.feature.registration.select_duplicate.DriverDuplicate" />
+        <action android:id="@id/actionConfirmChangeNumberToConfirmDocument" app:destination="@id/confirmDocument" />
+    </fragment>
+    <fragment android:name="com.taxsee.feature.registration.confirm_document.ConfirmDocumentFragment" android:id="@id/confirmDocument">
+        <argument android:name="registrationToken" app:argType="string" />
+        <argument android:name="countryCode" app:argType="string" />
+        <argument android:name="phone" app:argType="string" />
+        <argument android:name="duplicate" app:argType="com.taxsee.feature.registration.select_duplicate.DriverDuplicate" />
+        <action android:id="@id/actionConfirmDocumentToNumberSuccessfullyChanged" app:destination="@id/numberSuccessfullyChanged" />
+    </fragment>
+    <fragment android:name="com.taxsee.feature.registration.number_successfully_changed.NumberSuccessfullyChangedFragment" android:id="@id/numberSuccessfullyChanged">
+        <argument android:name="registrationToken" app:argType="string" />
+        <argument android:name="phone" app:argType="string" />
+        <argument android:name="duplicate" app:argType="com.taxsee.feature.registration.select_duplicate.DriverDuplicate" />
+    </fragment>
+    <fragment android:name="com.taxsee.feature.registration.RegisterFinishedFragment" android:id="@id/registerFinished" />
+</navigation>

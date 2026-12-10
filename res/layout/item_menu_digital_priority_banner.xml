@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" android:textDirection="locale" android:layoutDirection="locale" app:cardCornerRadius="0.0dp" app:cardUseCompatPadding="false"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingHorizontal="16.0dp" android:paddingVertical="12.0dp">
+            <com.google.android.material.textview.MaterialTextView android:textAppearance="@style/TextAppearance.SubTitle" android:textColor="@color/text_subtitle" android:id="@id/tv_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/commission_fmt" />
+            <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp">
+                <com.google.android.material.textview.MaterialTextView android:textAppearance="@style/TextAppearance.Text_30_700" android:textColor="@color/text_accent" android:id="@id/tv_current_value" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                <com.google.android.material.textview.MaterialTextView android:textAppearance="@style/TextAppearance.BoldTitle" android:textColor="@color/text_title" android:id="@id/tv_value_divider" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="/" android:layout_marginHorizontal="4.0dp" />
+                <com.google.android.material.textview.MaterialTextView android:textAppearance="@style/TextAppearance.BoldTitle" android:textColor="@color/text_title" android:id="@id/tv_max_value" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp">
+                <com.google.android.material.textview.MaterialTextView android:textAppearance="@style/TextAppearance.SubTitle" android:textColor="@color/text_title" android:id="@id/tv_description_link" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                <androidx.appcompat.widget.AppCompatImageView android:id="@id/ivNavNext" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_details" app:tint="@color/icon_default" />
+            </LinearLayout>
+        </LinearLayout>
+        <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="end|center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="16.0dp" android:src="@drawable/img_digital_priority_banner" />
+    </FrameLayout>
+</com.google.android.material.card.MaterialCardView>

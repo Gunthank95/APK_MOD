@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@color/card_background" android:layout_width="match_parent" android:layout_height="match_parent" android:textDirection="locale" android:layoutDirection="locale"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:id="@id/appbar" layout="@layout/view_fragment_appbar" />
+    <androidx.core.widget.NestedScrollView android:id="@id/content" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_above="@id/bottomDivider" android:layout_below="@id/appbar">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <include android:id="@id/orderHeader" layout="@layout/layout_shared_intercity_order_header" />
+            <com.google.android.material.divider.MaterialDivider android:id="@id/topDivider" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="26.0dp" />
+            <com.google.android.material.tabs.TabLayout android:id="@id/tabLayout" android:layout_width="match_parent" android:layout_height="wrap_content" style="@style/Widget.AppTheme.TabLayout.SharedInterCity">
+                <com.google.android.material.tabs.TabItem android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/shared_intercity_passengers_tab_title" />
+            </com.google.android.material.tabs.TabLayout>
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/passengerList" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:overScrollMode="never" android:paddingVertical="4.0dp" app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" />
+            <com.google.android.material.textview.MaterialTextView android:textAppearance="@style/TextAppearance.IllustrationText" android:textColor="@color/text_title" android:gravity="center" android:id="@id/tvEmptyPassengers" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="100.0dp" android:text="@string/shared_intercity_no_passengers" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+    <com.google.android.material.divider.MaterialDivider android:id="@id/bottomDivider" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_above="@id/bottomContainer" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/bottomContainer" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+        <com.google.android.material.button.MaterialButton android:id="@id/btnActions" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/Actions" android:layout_weight="1.0" android:layout_marginEnd="8.0dp" style="?materialButtonOutlinedStyle" />
+        <com.google.android.material.button.MaterialButton android:id="@id/btnMainAction" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/shared_intercity_start" android:layout_weight="1.0" android:layout_marginStart="8.0dp" />
+    </LinearLayout>
+    <FrameLayout android:id="@id/contentScrim" android:background="@color/shared_intercity_scrim_background" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@id/appbar" android:layout_alignParentBottom="true" android:alpha="0.6">
+        <com.google.android.material.progressindicator.CircularProgressIndicator android:layout_gravity="center" android:id="@id/progressFragmentLoad" android:layout_width="wrap_content" android:layout_height="wrap_content" android:indeterminate="true" />
+    </FrameLayout>
+</RelativeLayout>

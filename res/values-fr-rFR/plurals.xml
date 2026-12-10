@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="confirmation_code_attempts_left">
+        <item quantity="one">Le code est incorrect. Il vous reste %d tentatives pour pouvoir se connecter.</item>
+        <item quantity="other">Le code est incorrect. Il vous reste %d tentatives pour pouvoir se connecter.</item>
+    </plurals>
+    <plurals name="confirmation_code_attempts_left_short">
+        <item quantity="one">Il vous reste %d tentative pour pouvoir se connecter.</item>
+        <item quantity="other">Il vous reste %d tentative pour pouvoir se connecter.</item>
+    </plurals>
+    <plurals name="next_order_accepted_countdown_message">
+        <item quantity="one">La commande sera acceptée dans %1$s seconde</item>
+        <item quantity="other">La commande sera acceptée dans %1$s secondes</item>
+    </plurals>
+    <plurals name="next_order_countdown_message">
+        <item quantity="one">La commande sera annulée dans %1$s second</item>
+        <item quantity="other">La commande sera annulée dans %1$s seconds</item>
+    </plurals>
+    <plurals name="quantity_in_days">
+        <item quantity="one">%d jour</item>
+        <item quantity="other">%d jours</item>
+    </plurals>
+</resources>

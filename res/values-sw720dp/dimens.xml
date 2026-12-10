@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="padding">10.0dp</dimen>
+    <dimen name="padding_modest">6.0dp</dimen>
+    <dimen name="padding_small">3.0dp</dimen>
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/bg_goal_progress_card" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:elevation="0.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textAppearance="@style/TextAppearance.Text_18_500" android:textColor="@color/text_4" android:id="@id/tvName" android:layout_width="match_parent" android:layout_height="wrap_content" android:includeFontPadding="false" />
+    <TextView android:textAppearance="@style/TextAppearance.Text_14_500" android:textColor="@color/text_4" android:id="@id/tvPurpose" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:includeFontPadding="false" />
+    <com.google.android.material.progressindicator.LinearProgressIndicator android:id="@id/pProgress" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="14.0dp" android:indeterminate="false" app:indicatorColor="@color/goals_progress_card_progress_indicator_foreground" app:trackColor="@color/goals_progress_card_progress_indicator_background" app:trackCornerRadius="4.0dp" app:trackThickness="8.0dp" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:baselineAligned="false">
+        <include android:id="@id/statProgress" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" layout="@layout/goal_status_card" />
+        <include android:id="@id/statDates" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="8.0dp" layout="@layout/goal_status_card" />
+    </LinearLayout>
+</LinearLayout>

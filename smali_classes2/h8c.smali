@@ -1,0 +1,11 @@
+.class public interface abstract Lh8c;
+.super Ljava/lang/Object;
+.source "r8-map-id-74e14eddadf5a2990c4b082c0659e2a9200128232af0b50604dd025c39854c35"
+
+# interfaces
+.implements Ljava/lang/AutoCloseable;
+
+
+# virtual methods
+.method public abstract I(Lhq0;J)J
+.end method

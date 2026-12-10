@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:textDirection="ltr" android:layoutDirection="ltr"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.google.android.material.textfield.TextInputLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.taxsee.shared.feature.formated_edit_text.ui.FormatEditText android:layout_gravity="start" android:id="@id/et_phone" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="1" android:imeOptions="actionSend|flagNoFullscreen|flagNoExtractUi" android:imeActionId="5" app:formatType="phone" />
+    </com.google.android.material.textfield.TextInputLayout>
+</LinearLayout>

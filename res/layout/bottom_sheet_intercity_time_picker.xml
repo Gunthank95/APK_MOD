@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center_horizontal" android:id="@id/iv_slide_down" android:layout_width="wrap_content" android:layout_height="10.0dp" android:layout_marginBottom="16.0dp" android:src="@drawable/ic_slide_to_bottom_arrow_black" app:tint="@color/icon_default" />
+    <com.google.android.material.textview.MaterialTextView android:textAppearance="@style/TextAppearance.BottomSheetTitle" android:textColor="@color/text_title" android:id="@id/tv_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/intercity_direction_time_title" />
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="24.0dp" android:layoutDirection="ltr">
+        <kankan.wheel.widget.WheelView android:id="@id/hours_wheel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layoutDirection="ltr" />
+        <com.google.android.material.textview.MaterialTextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text=":" android:paddingHorizontal="54.0dp" />
+        <kankan.wheel.widget.WheelView android:id="@id/minutes_wheel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layoutDirection="ltr" />
+    </LinearLayout>
+    <com.google.android.material.button.MaterialButton android:id="@id/btn_save" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="24.0dp" android:text="@string/Select" />
+</LinearLayout>

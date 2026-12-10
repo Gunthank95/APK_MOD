@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+        <include layout="@layout/view_fragment_appbar" />
+        <LinearLayout android:orientation="vertical" android:padding="16.0dp" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+            <com.google.android.material.textfield.TextInputLayout android:id="@id/il_enter_country" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="@string/country" app:endIconDrawable="@drawable/ic_chevron_right_round" app:endIconMode="custom" app:endIconTint="@color/icon_default" app:startIconTint="@null">
+                <com.google.android.material.textfield.TextInputEditText android:id="@id/et_enter_country" android:focusable="false" android:focusableInTouchMode="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:cursorVisible="false" android:inputType="textNoSuggestions" />
+            </com.google.android.material.textfield.TextInputLayout>
+            <com.google.android.material.textfield.TextInputLayout android:id="@id/il_enter_number" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="24.0dp" app:endIconDrawable="@drawable/ic_close_24dp" app:endIconMode="clear_text" app:endIconTint="@color/icon_default">
+                <com.google.android.material.textfield.TextInputEditText android:id="@id/et_enter_number" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="text" android:imeOptions="actionDone|flagNoFullscreen|flagNoExtractUi" />
+            </com.google.android.material.textfield.TextInputLayout>
+            <com.google.android.material.textfield.TextInputLayout android:id="@id/il_enter_expired_date" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="24.0dp" android:hint="@string/registration_document_expired_date_hint" app:endIconDrawable="@drawable/ic_chevron_down" app:endIconMode="custom" app:endIconTint="@color/icon_default" app:startIconTint="@null">
+                <com.google.android.material.textfield.TextInputEditText android:id="@id/et_enter_expired_date" android:focusable="false" android:focusableInTouchMode="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:cursorVisible="false" android:inputType="textNoSuggestions" />
+            </com.google.android.material.textfield.TextInputLayout>
+        </LinearLayout>
+        <com.google.android.material.button.MaterialButton android:id="@id/b_next" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="16.0dp" android:text="@string/Next" android:layout_marginHorizontal="16.0dp" />
+    </LinearLayout>
+    <com.taxsee.view.progressbar.TaxseeProgressBar android:id="@id/pb_fullscreen" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" style="@style/TaxseeProgressBar" />
+</FrameLayout>

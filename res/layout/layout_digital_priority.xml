@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView android:layout_gravity="end" android:id="@id/digital_priority_content" android:focusable="true" android:clickable="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:layout_marginBottom="8.0dp" android:layout_marginStart="4.0dp" android:layout_marginEnd="16.0dp" app:cardBackgroundColor="@color/background_1" app:cardCornerRadius="24.0dp" app:cardElevation="4.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="48.0dp" android:paddingStart="16.0dp" android:paddingEnd="6.0dp">
+        <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <com.google.android.material.textview.MaterialTextView android:textAppearance="@style/TextAppearance.Text_12_400" android:textSize="12.0dp" android:textColor="@color/text_subtitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/digital_priority" android:includeFontPadding="false" />
+            <com.google.android.material.textview.MaterialTextView android:textAppearance="@style/TextAppearance.Text_14_500" android:textSize="14.0dp" android:textColor="@color/text_title" android:id="@id/digital_priority_value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:includeFontPadding="false" />
+        </LinearLayout>
+        <FrameLayout android:layout_width="36.0dp" android:layout_height="36.0dp" android:layout_marginStart="8.0dp">
+            <com.google.android.material.progressindicator.CircularProgressIndicator android:layout_gravity="center" android:id="@id/digital_priority_progress" android:layout_width="wrap_content" android:layout_height="wrap_content" android:indeterminate="false" app:indicatorColor="@color/background_accent" app:indicatorSize="36.0dp" app:trackColor="@color/background_34" app:trackThickness="3.0dp" />
+            <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center" android:layout_width="16.0dp" android:layout_height="18.0dp" android:src="@drawable/img_priority" android:contentDescription="@null" />
+        </FrameLayout>
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

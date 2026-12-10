@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.core.widget.NestedScrollView android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layoutDirection="locale">
+            <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center_horizontal" android:id="@id/ivSlideDown" android:layout_width="wrap_content" android:layout_height="10.0dp" android:layout_marginTop="10.0dp" android:src="@drawable/ic_slide_to_bottom_arrow_black" app:tint="@color/icon_default" />
+            <com.google.android.material.textview.MaterialTextView android:textAppearance="@style/TextAppearance.BottomSheetTitle" android:textColor="@color/text_subtitle" android:id="@id/tvAssignTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:text="@string/next_order_assigned" android:layout_marginHorizontal="16.0dp" />
+            <include android:id="@id/layout_order_info" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" layout="@layout/layout_order_info" />
+            <com.taxsee.driver.TaxseeCircularProgressIndicator android:layout_gravity="center_horizontal" android:id="@id/pLoading" android:layout_width="match_parent" android:layout_height="wrap_content" android:indeterminate="true" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+    <include android:id="@id/statusPanel" layout="@layout/bubble_order_screen_old_bottom_panel" />
+</LinearLayout>

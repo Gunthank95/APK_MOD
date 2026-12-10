@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="confirmation_code_attempts_left">
+        <item quantity="one">Код неверный. Осталась %d попытка ввода.</item>
+        <item quantity="other">Код неверный. Осталось %d попыток ввода.</item>
+    </plurals>
+    <plurals name="confirmation_code_attempts_left_short">
+        <item quantity="one">Осталась %d попытка ввода.</item>
+        <item quantity="other">Осталось %d попыток ввода.</item>
+    </plurals>
+</resources>

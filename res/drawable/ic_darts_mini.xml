@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<inset android:drawable="@drawable/darts_mini" android:insetBottom="6.0dp" android:inset="6.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

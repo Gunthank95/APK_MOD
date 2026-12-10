@@ -1,0 +1,103 @@
+.class public final synthetic Lhe9;
+.super Ljava/lang/Object;
+.source "r8-map-id-74e14eddadf5a2990c4b082c0659e2a9200128232af0b50604dd025c39854c35"
+
+# interfaces
+.implements Landroid/view/View$OnClickListener;
+
+
+# instance fields
+.field public final synthetic d:I
+
+.field public final synthetic e:Lcom/taxsee/feature/network_diagnostics/ui/NetworkDiagnosticsActivity;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lcom/taxsee/feature/network_diagnostics/ui/NetworkDiagnosticsActivity;I)V
+    .locals 0
+
+    .line 1
+    iput p2, p0, Lhe9;->d:I
+
+    .line 3
+    iput-object p1, p0, Lhe9;->e:Lcom/taxsee/feature/network_diagnostics/ui/NetworkDiagnosticsActivity;
+
+    .line 5
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 8
+    return-void
+.end method
+
+
+# virtual methods
+.method public final onClick(Landroid/view/View;)V
+    .locals 0
+
+    .line 1
+    iget p1, p0, Lhe9;->d:I
+
+    .line 3
+    iget-object p0, p0, Lhe9;->e:Lcom/taxsee/feature/network_diagnostics/ui/NetworkDiagnosticsActivity;
+
+    .line 5
+    packed-switch p1, :pswitch_data_0
+
+    .line 8
+    sget-object p1, Lcom/taxsee/feature/network_diagnostics/ui/NetworkDiagnosticsActivity;->G0:[Lgw7;
+
+    .line 10
+    invoke-virtual {p0}, Lcom/taxsee/feature/network_diagnostics/ui/NetworkDiagnosticsActivity;->w()Ll5f;
+
+    .line 13
+    move-result-object p0
+
+    .line 14
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 17
+    iget-object p0, p0, Ll5f;->e:Lzq0;
+
+    .line 19
+    sget-object p1, Lwe9;->a:Lwe9;
+
+    .line 21
+    invoke-interface {p0, p1}, Lvmd;->c(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 24
+    return-void
+
+    .line 25
+    :pswitch_0
+    sget-object p1, Lcom/taxsee/feature/network_diagnostics/ui/NetworkDiagnosticsActivity;->G0:[Lgw7;
+
+    .line 27
+    invoke-virtual {p0}, Lcom/taxsee/feature/network_diagnostics/ui/NetworkDiagnosticsActivity;->w()Ll5f;
+
+    .line 30
+    move-result-object p0
+
+    .line 31
+    invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
+
+    .line 34
+    iget-object p0, p0, Ll5f;->e:Lzq0;
+
+    .line 36
+    sget-object p1, Lve9;->a:Lve9;
+
+    .line 38
+    invoke-interface {p0, p1}, Lvmd;->c(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 41
+    return-void
+
+    .line 42
+    nop
+
+    .line 43
+    :pswitch_data_0
+    .packed-switch 0x0
+        :pswitch_0
+    .end packed-switch
+.end method

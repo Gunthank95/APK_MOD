@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="?selectableItemBackground" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48.0dp" android:paddingHorizontal="16.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.google.android.material.radiobutton.MaterialRadioButton android:textAppearance="@style/TextAppearance.Title" android:textColor="@color/text_title" android:id="@id/rb_item" android:clickable="false" android:layout_width="match_parent" android:layout_height="wrap_content" android:textDirection="locale" android:paddingStart="16.0dp" android:paddingEnd="0.0dp" />
+</LinearLayout>

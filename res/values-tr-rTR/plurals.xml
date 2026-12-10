@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="confirmation_code_attempts_left">
+        <item quantity="one">Kod yanlış. Kalan giriş denemesi sayısı %d.</item>
+        <item quantity="other">Kod yanlış. Kalan giriş denemesi sayısı %d.</item>
+    </plurals>
+    <plurals name="confirmation_code_attempts_left_short">
+        <item quantity="one">Kalan giriş denemesi sayısı %d.</item>
+        <item quantity="other">Kalan giriş denemesi sayısı %d.</item>
+    </plurals>
+    <plurals name="next_order_accepted_countdown_message">
+        <item quantity="one">Talep %1$s saniye sonra kabul edilecek</item>
+        <item quantity="other">Заказ будет принят через %1$s секунд</item>
+    </plurals>
+    <plurals name="next_order_countdown_message">
+        <item quantity="one">%1$s saniye sonra talep iptal edilecek</item>
+        <item quantity="other">%1$s saniye sonra talep iptal edilecek</item>
+    </plurals>
+    <plurals name="quantity_in_days">
+        <item quantity="one">%d gün</item>
+        <item quantity="other">%d gün</item>
+    </plurals>
+</resources>

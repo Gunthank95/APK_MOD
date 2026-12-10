@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="confirmation_code_attempts_left">
+        <item quantity="one">Код неверный. Осталась %d попытка ввода.</item>
+        <item quantity="two">Код неверный. Осталось %d попытки ввода.</item>
+        <item quantity="few">Код неверный. Осталось %d попытки ввода.</item>
+        <item quantity="many">Код неверный. Осталось %d попыток ввода.</item>
+        <item quantity="other">Код неверный. Осталось %d попыток ввода.</item>
+    </plurals>
+    <plurals name="confirmation_code_attempts_left_short">
+        <item quantity="one">Осталась %d попытка ввода.</item>
+        <item quantity="two">Осталось %d попытки ввода.</item>
+        <item quantity="few">Осталось %d попытки ввода.</item>
+        <item quantity="many">Осталось %d попыток ввода.</item>
+        <item quantity="other">Осталось %d попыток ввода.</item>
+    </plurals>
+    <plurals name="mtrl_badge_content_description">
+        <item quantity="one">%d new notification</item>
+        <item quantity="other">%d new notifications</item>
+    </plurals>
+    <plurals name="next_order_accepted_countdown_message">
+        <item quantity="one">Заказ будет принят через %1$s секунду</item>
+        <item quantity="two">Заказ будет принят через %1$s секунды</item>
+        <item quantity="few">Заказ будет принят через %1$s секунды</item>
+        <item quantity="other">Заказ будет принят через %1$s секунд</item>
+    </plurals>
+    <plurals name="next_order_countdown_message">
+        <item quantity="one">Заказ будет отменен через %1$s секунду</item>
+        <item quantity="two">Заказ будет отменен через %1$s секунды</item>
+        <item quantity="few">Заказ будет отменен через %1$s секунды</item>
+        <item quantity="other">Заказ будет отменен через %1$s секунд</item>
+    </plurals>
+    <plurals name="quantity_in_days">
+        <item quantity="zero">%d дней</item>
+        <item quantity="one">%d день</item>
+        <item quantity="two">%d дня</item>
+        <item quantity="few">%d дня</item>
+        <item quantity="many">%d дней</item>
+        <item quantity="other">%d дней</item>
+    </plurals>
+</resources>

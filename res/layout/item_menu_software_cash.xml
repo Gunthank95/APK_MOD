@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView android:layout_width="match_parent" android:layout_height="wrap_content" android:textDirection="locale" android:layoutDirection="locale" app:cardCornerRadius="0.0dp" app:cardUseCompatPadding="false"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="vertical" android:id="@id/v_touch_zone" android:background="?selectableItemBackground" android:paddingTop="12.0dp" android:paddingBottom="4.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingHorizontal="16.0dp">
+            <com.google.android.material.textview.MaterialTextView android:textAppearance="@style/TextAppearance.Text_30_700" android:textColor="@color/text_accent" android:id="@id/tv_balance" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            <com.google.android.material.textview.MaterialTextView android:textAppearance="@style/TextAppearance.SubTitle" android:textColor="@color/text_3" android:id="@id/tv_open_software_cash" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:text="Перейти в кассу" app:drawableEndCompat="@drawable/ic_details" app:drawableTint="@color/icon_default" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingHorizontal="16.0dp" android:paddingVertical="12.0dp">
+            <com.google.android.material.button.MaterialButton android:textAppearance="@style/TextAppearance.Text_14_700" android:id="@id/b_refresh" android:visibility="gone" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="Обновить баланс" android:layout_weight="1.0" android:layout_marginEnd="16.0dp" style="?materialButtonOutlinedStyle" />
+            <com.google.android.material.button.MaterialButton android:textAppearance="@style/TextAppearance.Text_14_700" android:id="@id/b_main_operation" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" app:backgroundTint="@color/background_11" app:rippleColor="@color/background_1" style="?borderlessButtonStyle" />
+        </LinearLayout>
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

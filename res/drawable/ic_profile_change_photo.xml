@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@drawable/bg_profile_change_photo_outer" />
+    <item android:drawable="@drawable/bg_profile_change_photo_inner" android:left="3.0dp" android:top="3.0dp" android:right="3.0dp" android:bottom="3.0dp" />
+    <item android:drawable="@drawable/ic_camera" android:left="8.0dp" android:top="9.0dp" android:right="8.0dp" android:bottom="7.0dp" />
+</layer-list>

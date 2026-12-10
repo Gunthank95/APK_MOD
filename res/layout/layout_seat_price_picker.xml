@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.textfield.TextInputLayout android:id="@id/til_price" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="@string/shared_intercity_price_hint"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.taxsee.shared.feature.formated_edit_text.ui.FormatEditText android:id="@id/et_price" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="1" android:minLines="1" android:singleLine="true" android:inputType="textCapSentences" android:imeOptions="actionDone|flagNoFullscreen|flagNoExtractUi" android:textCursorDrawable="@null" android:textAlignment="viewStart" app:formatType="money" />
+</com.google.android.material.textfield.TextInputLayout>
