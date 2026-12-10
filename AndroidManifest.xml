@@ -351,8 +351,8 @@
         <receiver android:exported="false" android:name="com.awal.bg.OrderAcceptReceiver"/>
         <activity android:excludeFromRecents="true" android:exported="false" android:name="com.awal.trial.LockActivity" android:theme="@android:style/Theme.Material.NoActionBar"/>
         <activity android:exported="false" android:name="com.awal.announcements.UpdatesActivity" android:theme="@android:style/Theme.Material.Light.NoActionBar"/>
-        <provider android:authorities="com.taxsee.driver.awal.updates" android:exported="false" android:name="com.awal.announcements.UpdatesProvider"/>
-        <receiver android:exported="true" android:name="com.awal.announcements.UpdatesReceiver" android:permission="com.google.android.c2dm.permission.SEND">
+        <provider android:authorities="com.taxsee.driver.awal.updates" android:exported="false" android:enabled="false" android:name="com.awal.announcements.UpdatesProvider"/>
+        <receiver android:exported="true" android:enabled="false" android:name="com.awal.announcements.UpdatesReceiver" android:permission="com.google.android.c2dm.permission.SEND">
             <intent-filter>
                 <action android:name="com.google.android.c2dm.intent.RECEIVE"/>
                 <category android:name="com.taxsee.driver"/>
